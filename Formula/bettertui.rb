@@ -13,7 +13,7 @@ class Bettertui < Formula
 
   def install
     python = Formula["python@3.12"].opt_bin/"python3.12"
-    system "uv", "venv", "--python", python, libexec
+    system "uv", "venv", "--clear", "--python", python, libexec
     system "uv", "pip", "install", "--python", libexec/"bin/python", "#{buildpath}[stream]"
     bin.install_symlink libexec/"bin/bettertui"
     bin.install_symlink libexec/"bin/bettertui-web"

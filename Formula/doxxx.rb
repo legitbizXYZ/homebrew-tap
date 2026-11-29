@@ -11,7 +11,7 @@ class Doxxx < Formula
 
   def install
     python = Formula["python@3.12"].opt_bin/"python3.12"
-    system "uv", "venv", "--python", python, libexec
+    system "uv", "venv", "--clear", "--python", python, libexec
     system "uv", "pip", "install", "--python", libexec/"bin/python", buildpath
     bin.install_symlink libexec/"bin/doxxx"
     bin.install_symlink libexec/"bin/doxxx-mcp"
