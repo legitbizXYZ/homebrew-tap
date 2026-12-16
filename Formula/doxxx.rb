@@ -1,8 +1,8 @@
 class Doxxx < Formula
-  desc "OSINT CLI and MCP server for email and username intelligence across 2,720+ scan vectors"
+  desc "OSINT CLI and MCP server for username, email and phone recon"
   homepage "https://github.com/legitbizXYZ/doxxx"
-  url "https://files.pythonhosted.org/packages/d3/33/2fb2f711ad15d3b60af55eef4deeba20078b6089e9ac987d38c968120329/doxxx-1.5.2.5.tar.gz"
-  sha256 "9db29fa37c2e22bbd10c7eb5c1bbddcd6ae80c535e188051fe68cac7957edb66"
+  url "https://files.pythonhosted.org/packages/f5/6e/b3575d111227b38b8dcef7c417b9b5c91e34c244f03a7bebbfa51bba9cbf/doxxx-1.7.0.2.tar.gz"
+  sha256 "4a455a6917a94fddd0b5e959bf1b8aaf8d19daf7d4767db12ba449f66475c155"
   license "MIT"
   head "https://github.com/legitbizXYZ/doxxx.git", branch: "main"
 
