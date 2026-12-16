@@ -19,6 +19,7 @@ brew install doxxx            # email & username OSINT CLI + MCP server
 brew install govint           # 20-source US public-records OSINT CLI
 brew install bettertui        # bettercap TUI & web dashboard (+ bettercap)
 brew install amass-wizard     # OWASP Amass v5 API key & validation wizard (+ amass, yq, jq)
+brew install lockbox          # age folder vaults, shredding, zero-knowledge share links
 ```
 
 or install directly without tapping first:
@@ -36,3 +37,4 @@ brew install legitbizXYZ/tap/amass-wizard
 | `govint` | `govint` | `python@3.12` | [legitbizXYZ/govint](https://github.com/legitbizXYZ/govint) |
 | `bettertui` | `bettertui`, `bettertui-web` | `bettercap`, `python@3.12` | [legitbizXYZ/bettertui](https://github.com/legitbizXYZ/bettertui) |
 | `amass-wizard` | `amass-wizard` | `amass`, `yq`, `jq` | [legitbizXYZ/amass-wizard](https://github.com/legitbizXYZ/amass-wizard) |
+| `lockbox` | `lockbox` | none (static binary) | [legitbizXYZ/lockbox](https://github.com/legitbizXYZ/lockbox) |
